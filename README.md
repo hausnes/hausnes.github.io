@@ -31,3 +31,5 @@ Bloggen ligg i `blogg/`. Sjå [verktoy/README.md](verktoy/README.md) for korleis
 - **I søkelyset:** Endre `framheva` øvst i `prosjekt.js` til id-en til prosjektet du vil framheve.
 - **Filter:** Filterknappane blir laga automatisk frå `taggar` på kvart prosjekt.
 - **Skjermdumpar:** Køyr `sh verktoy/skjermdump.sh` frå rotmappa (krev Firefox). Prosjekt utan bilete får eit generert omslag.
+- **Byggje:** Køyr `node verktoy/bygg-prosjekt.mjs` etter kvar endring i `prosjekt.js` (første gong: `cd verktoy && npm install`). Skriptet skriv prosjektkorta inn i `index.html` som vanleg HTML, slik at søkjemotorar og KI-verktøy som ikkje køyrer JavaScript ser prosjekta. Ikkje rediger det som står mellom `<!-- bygg:... -->`-markørane for hand.
+- **Sitemap:** Legg nye prosjektsider under hausnes.no inn i `sitemap.xml`.

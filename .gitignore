@@ -11,3 +11,5 @@ settings.json
 __pycache__/
 
 hausnesbrogg/bileter/*.jpg
+
+node_modules/
