@@ -31,5 +31,6 @@ ta fireplace       "https://hausnes.github.io/fireplace/"
 ta matrix-terminal "https://hausnes.github.io/matrix-terminal/"
 ta kakeklikker     "https://hausnes.github.io/kakeklikkar/"
 ta terminal-dungeon "https://hausnes.github.io/terminal_dungeon/web/"
+ta norgerundt      "https://hausnes.github.io/norgerundt/"
 
 echo "Ferdig! Sjå $UT"

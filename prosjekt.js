@@ -22,6 +22,18 @@ const PORTFOLIO = {
 
   prosjekt: [
     {
+      id: "norgerundt",
+      tittel: "Norge Rundt på kart",
+      kort: "Eit søkbart kart over over 14 000 innslag i Norge Rundt frå 1976 til i dag, med tidskode og lenkje rett til episoden hos NRK.",
+      lang: "NRK sitt eige søk finn berre datoar, men kvar episode har innslagsmerke med stadnamn og tidskode i det opne programdataet. Python-skript hentar alle episodane, plasserer stadnamna med Kartverket sitt stadnamn-API og byggjer statiske JSON-filer. Sjølve sida er rein HTML og JavaScript med Leaflet og Kartverket sine topografiske kartfliser, utan database eller server. Folk kan melde inn feil og tilleggsinfo via Google-skjema eller GitHub.",
+      taggar: ["JavaScript", "HTML", "CSS", "Python", "Data"],
+      ikon: "🗺️",
+      bilete: "bileter/prosjekt/norgerundt.png",
+      demo: "https://www.hausnes.no/norgerundt/",
+      demoTekst: "Utforsk kartet",
+      kjelde: "https://github.com/hausnes/norgerundt",
+    },
+    {
       id: "terminal-dungeon",
       tittel: "Terminal Dungeon",
       kort: "Ein dungeon crawler på Amalie Skram VGS, der du må forbi baristaen, IT-ansvarleg og rektor for å få vitnemålet.",

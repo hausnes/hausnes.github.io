@@ -20,6 +20,7 @@ Utvalte prosjekt som ligg i eigne repositories:
 - https://github.com/hausnes/raspberry-mm
 - https://github.com/hausnes/matrix-terminal
 - https://github.com/hausnes/kakeklikkar
+- https://github.com/hausnes/norgerundt
 
 ## Bloggen
 
